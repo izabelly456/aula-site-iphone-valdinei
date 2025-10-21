@@ -3,7 +3,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  max-width: 1000px;
+  max-width: 450px;
   margin: 50px auto;
   gap: 40px;
 }
@@ -54,5 +54,7 @@ button:hover {
 .imagem img {
   width: 380px;
   border-radius: 15px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  object-fit: contain;
+  height: auto;
+
 }
