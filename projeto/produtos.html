@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Celulares - iPhones</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 20px; 
+      position: relative;
+    }
+
+    h1 { text-align: center; }
+
+    /* botão de voltar */
+    .voltar {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      text-decoration: none;
+      background-color: #111;
+      color: white;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 0.2s;
+    }
+
+    .voltar:hover {
+      background-color: #333;
+    }
+
+    .voltar span {
+      font-size: 20px;
+      line-height: 0;
+    }
+
+    .catalogo { 
+      display: flex; 
+      flex-wrap: wrap; 
+      gap: 20px; 
+      justify-content: center; 
+      margin-top: 60px; 
+    }
+
+    .iphone { 
+      border: 1px solid #ddd; 
+      border-radius: 10px; 
+      padding: 10px; 
+      text-align: center; 
+      width: 180px; 
+      cursor: pointer; 
+      transition: transform 0.2s; 
+      background: #fff;
+    }
+
+    .iphone:hover { 
+      transform: scale(1.05); 
+    }
+
+    .iphone img { 
+      width: 150px; 
+      height: auto; 
+    }
+
+    .iphone h3 { 
+      margin: 10px 0 5px 0; 
+      font-size: 16px; 
+    }
+
+    .iphone p { 
+      margin: 0; 
+      color: #555; 
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Botão de voltar -->
+  <a href="index.htm" class="voltar">
+    <span>←</span> Voltar ao Início
+  </a>
+
+  <h1>Catálogo de iPhones</h1>
+
+  <div class="catalogo">
+    <div class="iphone">
+      <img src="imagens/iphone-amarelo.png.webp" alt="iPhone 15 Pro">
+      <h3>iPhone 15 Pro</h3>
+      <p>R$ 8.999</p>
+    </div>
+    <div class="iphone">
+      <img src="imagens/iphone-azul.png.webp" alt="iPhone 15">
+      <h3>iPhone 15</h3>
+      <p>R$ 6.499</p>
+    </div>
+    <div class="iphone">
+      <img src="imagens/iphone-branco.png.webp" alt="iPhone 14 Pro">
+      <h3>iPhone 14 Pro</h3>
+      <p>R$ 6.999</p>
+    </div>
+    <div class="iphone">
+      <img src="imagens/iphone-preto.png.webp" alt="iPhone 14">
+      <h3>iPhone 14</h3>
+      <p>R$ 5.499</p>
+    </div>
+    <div class="iphone">
+      <img src="imagens/iphone-roxo.png" alt="iPhone 13 Pro">
+      <h3>iPhone 13 Pro</h3>
+      <p>R$ 4.999</p>
+    </div>
+    <div class="iphone">
+      <img src="imagens/iphone-vermelho.png" alt="iPhone 13">
+      <h3>iPhone 13</h3>
+      <p>R$ 3.999</p>
+    </div>
+  </div>
+</body>
+</html>

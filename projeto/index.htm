@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartTech Celulares - iPhones</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="imagens/logo-apple.png">
+</head>
+
+<body>
+  <header style="text-align: center; margin-top: 20px;">
+    <h1>Site Vendas Iphone</h1>
+    <nav style="margin-top: 10px;">
+      <a href="index.html">Início</a> |
+      <a href="produtos.html">Catálogo</a> |
+      <a href="detalhes.html">Detalhes</a> |
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main class="inicio">
+    <section class="descricao">
+      <h2>iPhone e suas Versões</h2>
+      <p><strong>O atual celular da sua escolha resistente de ver</strong></p>
+      <p>Em dois tamanhos perfeitos. Agora com um toque de amarelo.</p>
+      <p><b>A partir de R$899,50/mês ou R$10.899*</b></p>
+
+      <button onclick="window.location.href='contato.html'">Comprar!</button>
+
+      <h3>Escolha sua cor:</h3>
+      <div class="cores">
+        <span class="cor" style="background-color: #f5e050;" onclick="trocarImagem('iphone-amarelo.png.webp')"></span>
+        <span class="cor" style="background-color: #007bff;" onclick="trocarImagem('iphone-azul.png.webp')"></span>
+        <span class="cor" style="background-color: #ffffff; border: 1px solid #ccc;" onclick="trocarImagem('iphone-branco.png.webp')"></span>
+        <span class="cor" style="background-color: #333333;" onclick="trocarImagem('iphone-preto.png.webp')"></span>
+        <span class="cor" style="background-color: #6f42c1;" onclick="trocarImagem('iphone-roxo.png')"></span>
+        <span class="cor" style="background-color: #dc3545;" onclick="trocarImagem('iphone-vermelho.png')"></span>
+      </div>
+    </section>
+
+    <section class="imagem">
+      <img id="iphone-img" src="imagens/iphone-azul.png.webp" alt="Imagem principal do iPhone" style="max-width: 400px; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); transition: all 0.3s ease;">
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025----Iphones Celulares--- Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    function trocarImagem(nomeImagem) {
+      var img = document.getElementById('iphone-img');
+      img.onerror = function () {
+        this.onerror = null;
+        this.src = 'imagens/iphone-azul.png.webp';
+      };
+      img.src = 'imagens/' + nomeImagem;
+    }
+  </script>
+</body>
+</html>
